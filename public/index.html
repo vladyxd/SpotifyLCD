@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SpotifyLCD</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="screen" id="screen" data-mode="message">
+      <div class="bg" id="bg"></div>
+      <div class="tint"></div>
+
+      <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
+        <circle class="ring-track" cx="50" cy="50" r="48.6" />
+        <circle class="ring-fill" id="ring" cx="50" cy="50" r="48.6" pathLength="1" />
+      </svg>
+
+      <main class="lyrics" aria-live="polite">
+        <p class="line prev" id="prev"></p>
+        <p class="line current" id="current"></p>
+        <p class="line next" id="next"></p>
+      </main>
+
+      <section class="info">
+        <img class="art" id="art" alt="" hidden />
+        <p class="title" id="infoTitle"></p>
+        <p class="artist" id="infoArtist"></p>
+        <p class="note" id="infoNote"></p>
+      </section>
+
+      <footer class="meta" id="meta"></footer>
+
+      <section class="message">
+        <p class="message-title" id="msgTitle">Starting…</p>
+        <p class="message-body" id="msgBody"></p>
+      </section>
+    </div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

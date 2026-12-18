@@ -1,0 +1,15 @@
+{
+  "name": "spotify-lcd",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Synced Spotify lyrics on an NZXT Kraken LCD via CAM Web Integration",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node src/server.js --demo",
+    "test": "node --test"
+  }
+}
